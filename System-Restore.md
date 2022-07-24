@@ -1,0 +1,1 @@
+The system restore tool is a common first step in the troubleshooting process. Completing a system restore means restoring the computer back to a point prior to the last software download, registry, or driver configuration.  
