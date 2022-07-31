@@ -1,0 +1,1 @@
+Windows Security Center is a user-friendly tool used to control the security features on a Windows 10 device. It acts as a central point for all of the security settings on the device. The are 5 areas that are included in the Windows Security Center which are virus & threat protection, device performance & health, app control, firewall & network protection, and family options. 
