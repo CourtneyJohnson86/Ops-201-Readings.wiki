@@ -1,0 +1,4 @@
+Windows Registry is where programs store their configuration settings. The registry holds setting specific to users and overall settings for all users on the shared PC. The registry can be edited to create "registry hacks". Registry hacks can be used to do tasks like removing the lock screen or showing the seconds on the taskbar clock.
+
+
+Event Viewer displays the system's events in a log with added details. It details the error and warning events and helps to find the cause of most issues. The event log is broken up into 3 levels which are information, error, and warning. The information level provides information about the activity that is currently running. The warning level tells the user about any possible problems that may arise while the activity is running. Finally, the error level details the issue occurring while the activity is running. 
