@@ -1,0 +1,3 @@
+PowerShell was created by Mircosoft and is a command line shell interface that allows its users to control the computer via the command line. PowerShell uses cmdlets and has the ability to create automation and configure administrative tasks. 
+
+Hackers mostly use Powershell scripts because there is no need to download a trojan. Hackers use tools in the user's network to gain information which makes the attacks harder to detect. 
